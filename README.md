@@ -46,7 +46,7 @@ Every push to the connected branch triggers a new deployment automatically.
 - **Colours:** change the variables at the top of `style.css` (`--accent`, `--bg`, and so on).
 - **CV:** place `cv.pdf` in the folder and link to it with `<a href="cv.pdf">Download CV</a>`.
 - **Photo:** add `profile.jpg` and an `<img>` tag in the hero section.
---**
+
 ## Tech stack
 
 - HTML5
